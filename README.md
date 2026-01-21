@@ -132,6 +132,4 @@ Contributions are what make the open-source community such an amazing place to l
 
 ---
 
-## 📬 Contact
 
-Project Link: [https://github.com/your-username/chatmind](https://github.com/your-username/chatmind)
